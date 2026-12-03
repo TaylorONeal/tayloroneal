@@ -8,6 +8,11 @@ These days I also build and ship my own apps end to end: research, product desig
 pricing, store listings and release. Turns out the fastest way to stay honest about product
 work is to own every step of it, including the ones nobody puts on a slide.
 
+**Open to my next role.** I'm looking for senior product, product marketing or strategy
+work, in Austin or remote, and I'm genuinely excited about it. If you're building something
+interesting and want someone who can take it from fuzzy idea to shipped and measured,
+[let's talk](https://www.tayloroneal.com).
+
 - [tayloroneal.com](https://www.tayloroneal.com) for case studies and how to reach me
 - [@businesstaylor](https://x.com/businesstaylor) on X
 - [@grizzpm](https://www.youtube.com/@grizzpm) and [@thinkermetrics](https://www.youtube.com/@thinkermetrics) on YouTube
