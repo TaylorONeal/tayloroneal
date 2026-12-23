@@ -37,7 +37,8 @@ make a schedule graphic and share a public profile with class links.
 **[ClassStamp](https://classstamp.com)** keeps every class you take. Tap once when class
 starts, and when it ends the flow is waiting: every pose, in order, with sides and the peak.
 It keeps the list of poses, not the audio.
-[Android](https://play.google.com/store/apps/details?id=com.purafield.cuetrack) · iPhone soon
+[iOS](https://apps.apple.com/us/app/classstamp-flow-tracker/id6831702551) ·
+[Android](https://play.google.com/store/apps/details?id=com.purafield.cuetrack)
 
 **[CueCraft](https://www.cuecraftyoga.com)** plans a yoga class backward from the peak pose,
 then lets you rehearse and teach it from your phone with the cues in view.
