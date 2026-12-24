@@ -65,6 +65,7 @@ written up at [tayloroneal.com/projects](https://www.tayloroneal.com/projects).
 | Repo | What it is |
 |---|---|
 | [tandava](https://github.com/TaylorONeal/tandava) | Open-source studio management for yoga and movement studios. Powers Tandava Studio |
+| [couch-kit](https://github.com/TaylorONeal/couch-kit) | Set up a cheap Google TV stick step by step, then give it a self-hosted Home board: calendar, weather, to-dos, radio and nine animated themes |
 | [ai-yoga](https://github.com/TaylorONeal/ai-yoga) | Agent skills for yoga teachers: bios, class reconstruction, feedback, practice logs |
 | [ai-education](https://github.com/TaylorONeal/ai-education) | Teaching toolkit: question banks, rubric feedback, course pages, exam balance, with human review built in |
 | [data-analysis](https://github.com/TaylorONeal/data-analysis) | Skills that stop AI inventing numbers and make every figure cite its row |
@@ -73,8 +74,9 @@ written up at [tayloroneal.com/projects](https://www.tayloroneal.com/projects).
 | [clean-gmail](https://github.com/TaylorONeal/clean-gmail) | Gmail cleanup skills that protect receipts and contacts |
 | [unfollow](https://github.com/TaylorONeal/unfollow) | Review who you follow against preferences you confirm, then trim |
 
-Plus a drawer of fun little things, like a revived Instacube photo frame and an app that
-writes coffee cards for the Bonaverde Berlin: [side projects](SIDE-PROJECTS.md).
+Plus a drawer of fun little things, mostly old gadgets getting a second life: a 2007 iPod
+nano turned into a tiny TV station, a Surface RT back on the wall as a live-tile board, an
+app that writes coffee cards for the Bonaverde Berlin: [side projects](SIDE-PROJECTS.md).
 
 ### How I work
 
