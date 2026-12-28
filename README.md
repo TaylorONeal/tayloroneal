@@ -15,9 +15,9 @@ A connected portfolio of products built around real workflows, not just a galler
 | Product | Problem and product decision | Explore |
 | --- | --- | --- |
 | **Tandava Studio** | Studio operations connect scheduling, classes and pricing, staff rosters, member imports, booking-source analytics and check-in. Hosted and self-hosted options; additional workflows are available with sample data. | [Product](https://tandavastudio.com) · [Sample-data demo](https://tandavastudio.com/demo) · [Open source](https://github.com/TaylorONeal/tandava) |
-| **CueCraft** | Planning a yoga class and teaching it are different jobs. Design around a target pose, rehearse the flow, and take the cues into the class. | [Product](https://cuecraft.app) · [Web app](https://www.cuecraftyoga.com) |
-| **TeacherTree** | Reduce the repeated work of promoting classes: one schedule, a shareable public profile and reusable graphics. | [Product](https://teachertree.app) |
 | **ClassStamp** | Turn a class you take into a useful, structured reference: poses, sequence and sides rather than a recording to search later. | [Product](https://classstamp.com) |
+| **TeacherTree** | Reduce the repeated work of promoting classes: one schedule, a shareable public profile and reusable graphics. | [Product](https://teachertree.app) |
+| **CueCraft** | Planning a yoga class and teaching it are different jobs. Design around a target pose, rehearse the flow, and take the cues into the class. | [Product](https://cuecraft.app) · [Web app](https://www.cuecraftyoga.com) |
 | **ThinkerMetrics** | Make analytical thinking and product decisions easier to learn through practical examples and educational resources. | [Explore](https://thinkermetrics.com) |
 
 ## Open-source work worth exploring
