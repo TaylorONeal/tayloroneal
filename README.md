@@ -14,7 +14,7 @@ A connected portfolio of products built around real workflows, not just a galler
 
 | Product | Problem and product decision | Explore |
 | --- | --- | --- |
-| **Tandava Studio** | A studio has to manage bookings, schedules, memberships, payments, check-in and reporting together. One platform connects those workflows; studios can self-host or choose hosted service. | [Product](https://tandavastudio.com) · [Live demo](https://tandavastudio.com/demo) · [Open source](https://github.com/TaylorONeal/tandava) |
+| **Tandava Studio** | Studio operations connect scheduling, classes and pricing, staff rosters, member imports, booking-source analytics and check-in. Hosted and self-hosted options; additional workflows are available with sample data. | [Product](https://tandavastudio.com) · [Sample-data demo](https://tandavastudio.com/demo) · [Open source](https://github.com/TaylorONeal/tandava) |
 | **CueCraft** | Planning a yoga class and teaching it are different jobs. Design around a target pose, rehearse the flow, and take the cues into the class. | [Product](https://cuecraft.app) · [Web app](https://www.cuecraftyoga.com) |
 | **TeacherTree** | Reduce the repeated work of promoting classes: one schedule, a shareable public profile and reusable graphics. | [Product](https://teachertree.app) |
 | **ClassStamp** | Turn a class you take into a useful, structured reference: poses, sequence and sides rather than a recording to search later. | [Product](https://classstamp.com) |
@@ -25,10 +25,10 @@ A connected portfolio of products built around real workflows, not just a galler
 | Repository | What it demonstrates |
 | --- | --- |
 | [**Tandava**](https://github.com/TaylorONeal/tandava) | End-to-end SaaS design: operational workflows, domain modeling, access control and business analytics. |
-| [**Honest Data Analysis**](https://github.com/TaylorONeal/data-analysis) | Evidence-first analytics: schema checks, source citations, independent recomputation and decision-ready findings. |
+| [**Honest Data Analysis**](https://github.com/TaylorONeal/data-analysis) | Evidence-first analytics: schema checks, source citations, independent recomputation and decision-ready findings. [Worked example](https://github.com/TaylorONeal/data-analysis/blob/main/examples/worked-example.md). |
 | [**Mirror Palace**](https://github.com/TaylorONeal/mirror-palace) | A structured framework for more relevant assistant behavior, pattern recognition and thoughtful anticipation. |
 | [**AI Teaching Toolkit**](https://github.com/TaylorONeal/ai-education) | Applied AI workflow design with human review, instructional materials and rigorous assessment. |
-| [**Wayfare**](https://github.com/TaylorONeal/wayfare) | An early travel-planning toolkit that turns existing bookings into a mobile-first, offline itinerary. |
+| [**Wayfare**](https://github.com/TaylorONeal/wayfare) | An early travel-planning toolkit that turns existing bookings into a mobile-first, offline itinerary. [Fictional itinerary example](https://github.com/TaylorONeal/wayfare/blob/main/examples/sample-trip.html). |
 | [**Couch Kit**](https://github.com/TaylorONeal/couch-kit) | Device integration, self-hosted home dashboards and practical, documented setup. |
 
 ## How I work
