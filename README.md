@@ -1,24 +1,75 @@
 # Taylor O'Neal
 
-**Senior product leader | Product strategy, SaaS, analytics and systems integration**
+**Senior product leader · Austin, TX**
 
-I work out what to build, then ship it. Over 15 years in product and consulting, including work with Expedia, Microsoft and T-Mobile. At [Purafield Studio](https://www.purafieldstudio.com), I put that experience into practice by owning products from research and design through engineering, pricing, launch and support.
+I build apps at [Purafield Studio](https://www.purafieldstudio.com) and teach digital analytics and product management. I have 15+ years of experience in product and consulting, including work with Expedia, Microsoft and T-Mobile.
 
-**[Case studies and portfolio](https://www.tayloroneal.com/projects)** · [About and contact](https://www.tayloroneal.com) · [ThinkerMetrics](https://thinkermetrics.com)
+[Case studies](https://www.tayloroneal.com/projects) · [About and contact](https://www.tayloroneal.com) · [ThinkerMetrics](https://thinkermetrics.com)
 
-Austin, TX · Open to senior product, product marketing and strategy roles, in Austin or remote.
+## Apps I build
 
-## Selected product work
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A connected portfolio of products built around real workflows, not just a gallery of prototypes. Start with the live product, then explore how it works.
+[![Tandava Studio app preview](images/tandava-studio.png)](https://tandavastudio.com)
 
-| Product | Problem and product decision | Explore |
-| --- | --- | --- |
-| **Tandava Studio** | Studio operations connect scheduling, classes and pricing, staff rosters, member imports, booking-source analytics and check-in. Hosted and self-hosted options; additional workflows are available with sample data. | [Product](https://tandavastudio.com) · [Sample-data demo](https://tandavastudio.com/demo) · [Open source](https://github.com/TaylorONeal/tandava) |
-| **ClassStamp** | Turn a class you take into a useful, structured reference: poses, sequence and sides rather than a recording to search later. | [Product](https://classstamp.com) |
-| **TeacherTree** | Reduce the repeated work of promoting classes: one schedule, a shareable public profile and reusable graphics. | [Product](https://teachertree.app) |
-| **CueCraft** | Planning a yoga class and teaching it are different jobs. Design around a target pose, rehearse the flow, and take the cues into the class. | [Product](https://cuecraft.app) · [Web app](https://www.cuecraftyoga.com) |
-| **ThinkerMetrics** | Make analytical thinking and product decisions easier to learn through practical examples and educational resources. | [Explore](https://thinkermetrics.com) |
+**[Tandava Studio](https://tandavastudio.com)**
+
+Check in students, manage passes and see which channels fill the room. [Try the demo](https://tandavastudio.com/demo) · [Source](https://github.com/TaylorONeal/tandava)
+
+</td>
+<td width="50%" valign="top">
+
+[![ClassStamp app preview](images/classstamp.png)](https://classstamp.com)
+
+**[ClassStamp](https://classstamp.com)**
+
+Turn spoken yoga cues into a sequence you can revisit, with rounds and sides marked.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+[![TeacherTree app preview](images/teachertree.png)](https://teachertree.app)
+
+**[TeacherTree](https://teachertree.app)**
+
+Keep one schedule across studios and turn it into a booking page and weekly social posts.
+
+</td>
+<td width="50%" valign="top">
+
+[![CueCraft app preview](images/cuecraft.png)](https://cuecraft.app)
+
+**[CueCraft](https://cuecraft.app)**
+
+Pick a peak pose, build the sequence around it and rehearse with timed cues. [Open the web app](https://www.cuecraftyoga.com)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+[![JetSweep app preview](images/jetsweep.png)](https://www.purafieldstudio.com/apps/jetsweep)
+
+**[JetSweep](https://www.purafieldstudio.com/apps/jetsweep)**
+
+Work backward from boarding to see when to call a ride and how much time each step adds.
+
+</td>
+<td width="50%" valign="top">
+
+[![Alpine Pack app preview](images/alpine-pack.png)](https://www.purafieldstudio.com/apps/alpine-pack)
+
+**[Alpine Pack](https://www.purafieldstudio.com/apps/alpine-pack)**
+
+Decide what to rent, borrow or share, then check what actually made it into your pack.
+
+</td>
+</tr>
+</table>
 
 ## Open-source work worth exploring
 
@@ -31,22 +82,10 @@ A connected portfolio of products built around real workflows, not just a galler
 | [**Wayfare**](https://github.com/TaylorONeal/wayfare) | An early travel-planning toolkit that turns existing bookings into a mobile-first, offline itinerary. [Fictional itinerary example](https://github.com/TaylorONeal/wayfare/blob/main/examples/sample-trip.html). |
 | [**Couch Kit**](https://github.com/TaylorONeal/couch-kit) | Device integration, self-hosted home dashboards and practical, documented setup. |
 
-## How I work
+## Teaching and product work
 
-- **Product strategy:** understand the customer, choose a problem worth solving, and make the tradeoffs explicit.
-- **Delivery:** connect business intent to design, engineering, integrations and release.
-- **Analytics:** define what success means, validate the evidence and use it to improve the product.
-- **Systems thinking:** connect the parts of a workflow that usually get built in isolation.
+What decision would you change after seeing the data? That’s the kind of question I build lessons around at [ThinkerMetrics](https://thinkermetrics.com).
 
-My background includes enterprise product and consulting work, and eight years of university teaching, most recently in digital analytics and product management. MBA, University of Toronto (design thinking); MS Information Systems, Indiana University.
+At Purafield Studio, I handle research, design, engineering, pricing, launch and support. My background includes eight years of university teaching, an MBA from the University of Toronto and an MS in Information Systems from Indiana University.
 
-## More from the studio
-
-Focused products and experiments, beyond the featured work.
-
-- [JetSweep](https://www.purafieldstudio.com/apps/jetsweep) · airport departure planning with transparent buffers.
-- [Alpine Pack](https://www.purafieldstudio.com/apps/alpine-pack) · mountaineering gear and packing planning.
-- [WakeState](https://www.purafieldstudio.com/apps/wakestate) · offline-first sleep and wake journaling with appointment reports.
-- [More studio products](https://www.purafieldstudio.com) · [Side projects and hardware experiments](SIDE-PROJECTS.md) · [All public repositories](https://github.com/TaylorONeal?tab=repositories)
-
-If you're hiring for a product role that needs someone who can go from an unclear problem to a working product and a measurable next step, [let's connect](https://www.tayloroneal.com).
+[More studio apps](https://www.purafieldstudio.com) · [WakeState](https://www.purafieldstudio.com/apps/wakestate) · [Side projects and hardware experiments](SIDE-PROJECTS.md) · [All public repositories](https://github.com/TaylorONeal?tab=repositories)
