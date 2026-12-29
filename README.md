@@ -31,7 +31,6 @@ product management at Miami University.
 | [clean-gmail](https://github.com/TaylorONeal/clean-gmail) | Gmail cleanup skills that protect receipts and contacts |
 | [unfollow](https://github.com/TaylorONeal/unfollow) | Review social following lists against preferences you confirm |
 | [learntodj](https://github.com/TaylorONeal/learntodj) | Drill the concepts that decide whether a mix lands |
-| [saas-viber](https://github.com/TaylorONeal/SaaS-Viber) | The planning and documentation scaffolding under a vibe-coded SaaS |
 
 ### How I work
 
